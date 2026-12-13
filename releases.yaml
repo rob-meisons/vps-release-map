@@ -60,6 +60,6 @@ site-frame:
 
 # marvia.meisons.com: the snapshot-serving edge only (the producer runs on the
 # operator's laptop). Followed origin/main until 2026-11-24, when it was first
-# pinned to a tag.
+# pinned to a tag (v1.0.0; v1.2.0 on 2026-12-13).
 marvia:
-  live: v1.0.0
+  live: v1.2.0
