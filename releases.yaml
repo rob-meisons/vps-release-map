@@ -66,6 +66,10 @@ site-frame:
 
 # marvia.meisons.com: the snapshot-serving edge only (the producer runs on the
 # operator's laptop). Followed origin/main until 2026-11-24, when it was first
-# pinned to a tag (v1.0.0; v1.2.0 on 2026-12-13).
+# pinned to a tag (v1.0.0; v1.2.0 on 2026-12-13). Since 2026-12-20 it follows
+# the newest v-prod-<date> tag in the marvia repo (sites.yaml: allow
+# [latest, tag], latest_pattern "v-prod-{version}"), so pushing a v-prod tag
+# releases it; the first was v-prod-2026.12.20 (main at 942eecd, v1.3.0 + 16).
+# To hold back or roll back, replace {latest: true} with a tag pin.
 marvia:
-  live: v1.2.0
+  live: {latest: true}
